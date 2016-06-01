@@ -11,4 +11,5 @@ https://h5p.org/mark-the-words
 To see more about h5p see
 https://github.com/h5p/h5p-moodle-plugin
 
+###Grading
 Each incorrectly selected word will deduct a mark down to zero. The reason for this is to discourage a strategy of simply selecting all words. So if you select one correct and one incorrect answer you get zero marks. If you select all incorrect answers you will also get zero marks, etc etc.
