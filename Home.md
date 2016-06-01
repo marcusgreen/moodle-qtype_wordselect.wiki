@@ -8,7 +8,7 @@ https://moodle.org/mod/forum/discuss.php?d=239171
 https://docs.moodle.org/dev/Search_Question_Type
 
 ##H5p working example
-An working example using H5P
+A working example of the concept using H5P
 https://h5p.org/mark-the-words
 
 To see more about h5p see
