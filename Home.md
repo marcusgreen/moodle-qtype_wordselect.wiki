@@ -1,3 +1,6 @@
+##Goal
+To create a Moodle question type that allows a teacher to very easily create text where one or more words are indicated to be the correct answers. The student is presented with the text and can select one or more words and is marked according to if they are correct.
+
 ##Description
 
 This question type is designed to ask students to select text according to some criteria. For example "select the verb in the following sentence". Conceptually this is a little like a multiple choice question type (with multiple selectable options). The indicated words are correct and all other words are incorrect. The current code defines a word as some text with space around it, but there are circumstances where this might not be wanted, e.g. if you wanted to put selectable words within a table you might want to make the start/end of word delimiter to match the table cell tags, e.g. <td>word</td>.
@@ -19,7 +22,7 @@ https://h5p.org/mark-the-words
 To see more about h5p see
 https://github.com/h5p/h5p-moodle-plugin
 
-I have got this to display in moodle after doing the editing on an installation of Wordpress
+I have got this to display in moodle after doing the editing of the questions on an installation of Wordpress
 
 ###Grading
 Each incorrectly selected word will deduct a mark down to zero. The reason for this is to discourage a strategy of simply selecting all words. So if you select one correct and one incorrect answer you get zero marks. If you select all incorrect answers you will also get zero marks, etc etc.
@@ -27,4 +30,10 @@ Each incorrectly selected word will deduct a mark down to zero. The reason for t
 ###Grading
 It may be a good idea to have an option to display the correct answers under some circumstances. This might be done either through icons within the text or by displaying the question text with delimiters in the feedback area.
 
+###Status
+The code is currently working and I would describe it as Alpha version 0.5.
+
+###Roadmap
+ * Give feedback according to what word is selected, including feedback on the selection of incorrect words. 
+ * Work in the Moodle mobile App
 
