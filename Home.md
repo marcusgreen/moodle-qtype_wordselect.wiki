@@ -39,6 +39,7 @@ The code is currently working as an Alpha version and has been developed under M
  * Tests
  * Combined feedback
  * Check (or possibly not check) that something is checked
+ * A more sensible version number
 
 ###Roadmap
  * Feedback according to what word is selected. 
