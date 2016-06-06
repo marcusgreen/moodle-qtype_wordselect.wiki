@@ -33,6 +33,11 @@ It may be a good idea to have an option to display the correct answers under som
 ###Status
 The code is currently working and I would describe it as Alpha version 0.5.
 
+######TODO
+ * Backup/Restore
+ * Tests
+ * Combined feedback
+
 ###Roadmap
  * Feedback according to what word is selected. 
  * Work in the Moodle mobile App
