@@ -34,6 +34,6 @@ It may be a good idea to have an option to display the correct answers under som
 The code is currently working and I would describe it as Alpha version 0.5.
 
 ###Roadmap
- * Give feedback according to what word is selected, including feedback on the selection of incorrect words. 
+ * Feedback according to what word is selected. 
  * Work in the Moodle mobile App
 
