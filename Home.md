@@ -31,7 +31,8 @@ Each incorrectly selected word will deduct a mark down to zero. The reason for t
 It may be a good idea to have an option to display the correct answers under some circumstances. This might be done either through icons within the text or by displaying the question text with delimiters in the feedback area.
 
 ###Status
-The code is currently working and I would describe it as Alpha version 0.5.
+The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I will be testing it with the qpractice module.
+
 
 ######TODO
  * Backup/Restore
