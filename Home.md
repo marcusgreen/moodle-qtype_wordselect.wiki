@@ -38,6 +38,7 @@ The code is currently working as an Alpha version and has been developed under M
  * Backup/Restore
  * Tests
  * Combined feedback
+ * Check (or possibly not check) that something is checked
 
 ###Roadmap
  * Feedback according to what word is selected. 
