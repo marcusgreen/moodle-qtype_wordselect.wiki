@@ -25,10 +25,9 @@ https://github.com/h5p/h5p-moodle-plugin
 I have got this to display in moodle after doing the editing of the questions on an installation of Wordpress
 
 ###Grading
-Each incorrectly selected word will deduct a mark down to zero. The reason for this is to discourage a strategy of simply selecting all words. So if you select one correct and one incorrect answer you get zero marks. If you select all incorrect answers you will also get zero marks, etc etc.
+Each incorrectly selected word will deduct a mark down to zero. The reason for this is to discourage a strategy of simply selecting all words. So if you select one correct and one incorrect answer you get zero marks. If you select all incorrect answers you will also get zero marks, etc etc. All answers will be worth one mark, there will be no user setting of mark value.
 
-###Grading
-All answers will be worth one mark, there will be no user setting of mark value.
+###Feedback
 It may be a good idea to have an option to display the correct answers under some circumstances. This might be done either through icons within the text or by displaying the question text with delimiters in the feedback area.
 
 ###Status
