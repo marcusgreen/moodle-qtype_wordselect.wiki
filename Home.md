@@ -40,6 +40,7 @@ The code is currently working as an Alpha version and has been developed under M
  * Combined feedback
  * Check (or possibly not check) that something is checked
  * A more sensible version number
+ * The ability to include images with with the question text
 
 ###Roadmap
  * Feedback according to what word is selected. 
