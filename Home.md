@@ -11,9 +11,12 @@ Pedagogically this type of question has the advantage of it being possible to gi
 It has some ideas in common with this question type which was never completed.
 https://github.com/jayeshanandani/moodle-qtype_highlightwords
 The concept is discussed here
-https://moodle.org/mod/forum/discuss.php?d=251697
-https://moodle.org/mod/forum/discuss.php?d=239171
-https://docs.moodle.org/dev/Search_Question_Type
+
+ * https://moodle.org/mod/forum/discuss.php?d=251697
+ * https://moodle.org/mod/forum/discuss.php?d=239171
+ * https://moodle.org/mod/forum/discuss.php?d=327192
+ * https://docs.moodle.org/dev/Search_Question_Type
+
 
 ##H5p working example
 A working example of the concept using H5P
