@@ -43,12 +43,18 @@ defined in the editing form will be applied with each new check/attempt. This de
 If the quiz has the right answer display selected, square braces will be shown around any unselected
 correct words. The square braces are not related to the default characters used in the editing interface.
 This is designed to allow the user to see the correct responses within the text rather than look at the feedback
-area (an approach used in some other question types)
+area (an approach used in some other question types).
+
+###Images
+Images will work in the question type if they are pasted into the text editor. This means they get saved and 
+backed up as encoded text.
+
+###Sample questions
+The question type comes with a set of sample questions in xml format.
 
 ###Status
 The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I will be testing it with the qpractice module.
-
-
+ 
 ######TODO
  * Backup/Restore
  * Tests
