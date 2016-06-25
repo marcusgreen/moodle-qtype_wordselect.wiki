@@ -40,7 +40,10 @@ incorrect words are selected it will be marked as partially correct. In interact
 defined in the editing form will be applied with each new check/attempt. This defaults to 33.33%
 
 ###Feedback
-It may be a good idea to have an option to display the correct answers under some circumstances. This might be done either through icons within the text or by displaying the question text with delimiters in the feedback area.
+If the quiz has the right answer display selected, square braces will be shown around any unselected
+correct words. The square braces are not related to the default characters used in the editing interface.
+This is designed to allow the user to see the correct responses within the text rather than look at the feedback
+area (an approach used in some other question types)
 
 ###Status
 The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I will be testing it with the qpractice module.
@@ -50,7 +53,6 @@ The code is currently working as an Alpha version and has been developed under M
  * Backup/Restore
  * Tests
  * Combined feedback
- * Check (or possibly not check) that something is checked
  * A more sensible version number
  * The ability to include images with with the question text
 
