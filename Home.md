@@ -28,6 +28,9 @@ https://github.com/h5p/h5p-moodle-plugin
 I have got this to display in moodle after doing the editing of the questions on an installation of Wordpress
 
 ###Grading
+
+Selecting any incorrect word will cause the question to be graded as only partially correct.
+
 Each incorrectly selected word will deduct a mark down to zero. The reason for this is to discourage a strategy of simply selecting all words. So if you select one correct and one incorrect answer you get zero marks. If you select all incorrect answers you will also get zero marks, etc etc. All answers will be worth one mark, there will be no user setting of mark value.
 
 ###Feedback
