@@ -29,9 +29,15 @@ I have got this to display in moodle after doing the editing of the questions on
 
 ###Grading
 
-Selecting any incorrect word will cause the question to be graded as only partially correct.
+The marking is designed to discourage a strategy of "select all words so you are bound to 
+select all the right words". Each incorrectly selected word will deduct a mark down to zero.
+For example, selecting one correct and one incorrect mark will result in zero marks. Selecting one correct and
+two incorrect will also result in zero. A count of all incorrect marks is deducted from a count of
+all correct marks unless there is a negative result, in which case the mark is set to zero.
 
-Each incorrectly selected word will deduct a mark down to zero. The reason for this is to discourage a strategy of simply selecting all words. So if you select one correct and one incorrect answer you get zero marks. If you select all incorrect answers you will also get zero marks, etc etc. All answers will be worth one mark, there will be no user setting of mark value.
+An attempt will be graded as correct if all correct and no incorrect words are selected. If any  
+incorrect words are selected it will be marked as partially correct. In interactive mode the penalty
+defined in the editing form will be applied with each new check/attempt. This defaults to 33.33%
 
 ###Feedback
 It may be a good idea to have an option to display the correct answers under some circumstances. This might be done either through icons within the text or by displaying the question text with delimiters in the feedback area.
