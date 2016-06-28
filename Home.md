@@ -60,7 +60,7 @@ The code is currently working as an Alpha version and has been developed under M
  * Tests
  * Combined feedback
  * A more sensible version number
- * The ability to include images with with the question text
+
 
 ###Roadmap
  * Feedback according to what word is selected. 
