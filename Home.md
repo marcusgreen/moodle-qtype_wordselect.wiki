@@ -65,4 +65,6 @@ The code is currently working as an Alpha version and has been developed under M
 ###Roadmap
  * Feedback according to what word is selected. 
  * Work in the Moodle mobile App
+ * A way of marking some words unselectable
+ * Flexibility in assigning penalties
 
