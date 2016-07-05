@@ -53,7 +53,7 @@ backed up as encoded text.
 The question type comes with a set of sample questions in xml format.
 
 ###Status
-The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I will be testing it with the qpractice module
+The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
  
 ######TODO
  * Backup/Restore: Seems to be working 
