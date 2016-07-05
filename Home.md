@@ -53,18 +53,18 @@ backed up as encoded text.
 The question type comes with a set of sample questions in xml format.
 
 ###Status
-The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I will be testing it with the qpractice module.
+The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I will be testing it with the qpractice module
  
 ######TODO
- * Backup/Restore
- * Tests
- * Combined feedback
- * A more sensible version number
+ * Backup/Restore: Seems to be working 
+ * Tests: Behat tests created, may do some phpunit ones
+ * Combined feedback: Working
+
 
 
 ###Roadmap
- * Feedback according to what word is selected. 
- * Work in the Moodle mobile App
- * A way of marking some words unselectable
- * Flexibility in assigning penalties
+ * Feedback according to what word is selected: Only if it can be done with no/minimal syntax required
+ * Work in the Moodle mobile App: Probably not any time soon. It appears to work fine on standard mobile browsers.
+ * A way of marking some words unselectable. Only if it can be done with no/minimal syntax required
+ * Flexibility in assigning penalties. This is just a concept, I have no real ideas on this.
 
