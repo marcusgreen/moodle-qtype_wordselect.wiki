@@ -1,31 +1,11 @@
-##Goal
-To create a Moodle question type that allows a teacher to very easily create text where one or more words are indicated to be the correct answers. The student is presented with the text and can select one or more words and is marked according to if they are correct.
+##Word Select Question Type
+A very easy to use Moodle question type that allows a teacher to create text where one or more words are indicated to be the correct answers. The student is presented with the text and can select one or more words and is marked according to if they are correct.
 
 ##Description
 
 This question type is designed to ask students to select text according to some criteria. For example "select the verb in the following sentence". Conceptually this is a little like a multiple choice question type (with multiple selectable options). The indicated words (with the delimiting characters around them e.g. [sat])are correct and all other words are incorrect. A word as some text with space around it. HTML characters are stripped out first to generate a list of potentially selectable words, meaning it is possible to put words within a table.
 
 Pedagogically this type of question has the advantage of it being possible to give no clue as to which word is to be selected.  You might address the problem by offering four multiple choice options with different words in locations but this will narrow down the selection that the student can possibly make. By making every word selectable the student has little guide as to which is the correct answer.
-
-
-It has some ideas in common with this question type which was never completed.
-https://github.com/jayeshanandani/moodle-qtype_highlightwords
-The concept is discussed here
-
- * https://moodle.org/mod/forum/discuss.php?d=251697
- * https://moodle.org/mod/forum/discuss.php?d=239171
- * https://moodle.org/mod/forum/discuss.php?d=327192
- * https://docs.moodle.org/dev/Search_Question_Type
-
-
-##H5p working example
-A working example of the concept using H5P
-https://h5p.org/mark-the-words
-
-To see more about h5p see
-https://github.com/h5p/h5p-moodle-plugin
-
-I have got this to display in moodle after doing the editing of the questions on an installation of Wordpress
 
 ###Grading
 
@@ -52,19 +32,19 @@ backed up as encoded text.
 ###Sample questions
 The question type comes with a set of sample questions in xml format.
 
+###Accessibility
+The question requires the use of a mouse or pointing device. It might be possible to create code that would allow the answers to be entered via the keyboard (e.g. tabbing between words and another key to indicate selected). When a question
+is complete colour is used to indicate correct/incorrect response, correct word but these are augmented by  the use of titles and alt tags, i.e. "correct answer", "incorrect answer".
+
 ###Status
 The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
  
-######TODO
- * Backup/Restore: Seems to be working 
- * Tests: Behat tests created, may do some phpunit ones
- * Combined feedback: Working
 
-
-
-###Roadmap
- * Feedback according to what word is selected: Only if it can be done with no/minimal syntax required
+###Roadmap/possible future features
+ * Select groups of words: Additional syntax to mark incorrect chunks of text
+ * Improved Accessibility, see previous heading
+ * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
  * Work in the Moodle mobile App: Probably not any time soon. It appears to work fine on standard mobile browsers.
  * A way of marking some words unselectable. Only if it can be done with no/minimal syntax required
- * Flexibility in assigning penalties. This is just a concept, I have no real ideas on this.
+ * Flexibility in assigning penalties. This was a user request but I need more detail to consider
 
