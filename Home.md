@@ -37,7 +37,7 @@ has to click on the letters that make up words (e.g. find the animals in this sq
 The question type requires javascript to be enabled.  The primary use is expected to be via the use of a mouse or pointing device. It is possible to tab forwards and backwards through the words and to select and deselect using the right arrow key . When a question is complete, colour is used to indicate correct/incorrect response, correct word which these are augmented by  the use of titles and alt tags, i.e. "correct answer", "incorrect answer". 
 
 ###Testing
-It has been developed mainly with Chrome,Firefox and MS IE and briefly tested on various Android and Apple ioS devices. It comes with Behat scripts that perform testing by driving a web browser.
+It has been developed mainly with Chrome,Firefox and MS IE and briefly tested on various Android and Apple ioS devices. It comes with Behat scripts that perform testing by driving a web browser. Windows 8.1 and Debian Linux were the main development platforms.
 
 ###Status
 The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
