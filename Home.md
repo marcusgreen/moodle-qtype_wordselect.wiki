@@ -33,7 +33,7 @@ backed up as encoded text.
 The question type comes with a set of sample questions in xml format.
 
 ###Accessibility
-The question type requires javascript to be enabled.  The primary use is expected to be via the use of a mouse or pointing device. It is possible to tab forwards and backwards through the words and to select and deselect using the right arrow key . When a question is complete colour is used to indicate correct/incorrect response, correct word which these are augmented by  the use of titles and alt tags, i.e. "correct answer", "incorrect answer".
+The question type requires javascript to be enabled.  The primary use is expected to be via the use of a mouse or pointing device. It is possible to tab forwards and backwards through the words and to select and deselect using the right arrow key . When a question is complete, colour is used to indicate correct/incorrect response, correct word which these are augmented by  the use of titles and alt tags, i.e. "correct answer", "incorrect answer".
 
 ###Status
 The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
