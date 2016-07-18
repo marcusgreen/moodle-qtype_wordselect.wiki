@@ -42,7 +42,7 @@ It has been developed mainly with Chrome,Firefox and MS IE and briefly tested on
 ###Status
 The code is currently working as an Alpha version and has been developed under Moodl 3.0/3.1. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
 
-###Who am I
+###Who am I?
 Read a little about me here
 https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 
