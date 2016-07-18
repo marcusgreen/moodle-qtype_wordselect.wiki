@@ -30,7 +30,8 @@ Images will work in the question type if they are pasted into the text editor. T
 backed up as encoded text.
 
 ###Sample questions
-The question type comes with a set of sample questions in xml format.
+The question type comes with a set of sample questions in xml format. These illustrate issues such as non ASCII characters, the inclusion of images and the creation of word squares where each "word" is a single letter and the user
+has to click on the letters that make up words (e.g. find the animals in this square)
 
 ###Accessibility
 The question type requires javascript to be enabled.  The primary use is expected to be via the use of a mouse or pointing device. It is possible to tab forwards and backwards through the words and to select and deselect using the right arrow key . When a question is complete, colour is used to indicate correct/incorrect response, correct word which these are augmented by  the use of titles and alt tags, i.e. "correct answer", "incorrect answer". 
