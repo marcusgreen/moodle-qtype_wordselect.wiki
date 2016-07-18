@@ -46,7 +46,7 @@ The code is currently working as an Alpha version and has been developed under M
 Read a little about me here
 https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 
-
+***
 ###Roadmap/possible future features
  * Select groups of words: Additional syntax to mark incorrect chunks of text
  * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
