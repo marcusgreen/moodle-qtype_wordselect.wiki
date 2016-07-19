@@ -48,6 +48,7 @@ https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 
 ***
 ###Roadmap/possible future features
+ * Get it accepted in the Moodle plugins database 
  * Select groups of words: Additional syntax to mark incorrect chunks of text
  * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
  * Work in the Moodle mobile App: Probably not any time soon. It appears to work fine on standard mobile browsers.
