@@ -54,4 +54,4 @@ https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
  * Work in the Moodle mobile App: Probably not any time soon. It appears to work fine on standard mobile browsers.
  * A way of marking some words unselectable. Only if it can be done with no/minimal syntax required
  * Flexibility in assigning penalties. This was a user request but I need more detail to consider
-
+ * A generate a word square wizard
