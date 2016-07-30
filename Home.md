@@ -40,7 +40,7 @@ The question type requires javascript to be enabled.  The primary use is expecte
 It has been developed mainly with Chrome,Firefox and MS IE and briefly tested on various Android and Apple ioS devices. It comes with Behat scripts that perform testing by driving a web browser. Windows 8.1 and Debian Linux were the main development platforms.
 
 ###Status
-The code is currently working as an Beta version and has been developed under Moodl 3.0/3.1, it will probably work with other recent versions of Moodle. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
+The code is currently working as an Beta version and has been developed under Moodle 3.0/3.1, it will probably work with other recent versions of Moodle. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice
 
 ###Who am I?
 Read a little about me here
