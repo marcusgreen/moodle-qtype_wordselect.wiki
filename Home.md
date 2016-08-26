@@ -1,6 +1,10 @@
 ##Word Select Question Type
 A very easy to use Moodle question type that allows a teacher to create text where one or more words are indicated to be the correct answers. The student is presented with the text and can select one or more words and is marked according to if they are correct.
 
+You can see a short video of it in action in this Youtube video
+
+https://www.youtube.com/watch?v=FGv-c7fJIxo
+
 ##Description
 
 This question type is designed to ask students to select text according to some criteria. For example "select the verb in the following sentence". Conceptually this is a little like a multiple choice question type (with multiple selectable options). The indicated words (with the delimiting characters around them e.g. [sat])are correct and all other words are incorrect. The braces are not shown at runtime when a student is attempting the question. A word is considered to be some text with space around it. HTML characters are stripped out first to generate a list of potentially selectable words, meaning it is possible to put words within a table.
