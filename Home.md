@@ -3,7 +3,7 @@ A very easy to use Moodle question type that allows a teacher to create text whe
 
 You can see a short video of it in action in this Youtube video
 
-https://www.youtube.com/watch?v=FGv-c7fJIxo
+[WordSelect on Youtube](https://www.youtube.com/watch?v=FGv-c7fJIxo)
 
 ##Description
 
