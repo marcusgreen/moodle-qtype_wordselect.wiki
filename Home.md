@@ -44,7 +44,7 @@ The question type requires javascript to be enabled.  The primary use is expecte
 It has been developed mainly with Chrome,Firefox and MS IE and briefly tested on various Android and Apple ioS devices. It comes with Behat scripts that perform testing by driving a web browser. Windows 8.1 and Debian Linux were the main development platforms.
 
 ###Status
-The code is currently working as an Beta version and has been developed under Moodle 3.0/3.1, it will probably work with other recent versions of Moodle. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice. It has been discussed in the Moodle forums here
+The code is currently considered mature and stable and is available as a download from the Moodle plugins database. It been developed under Moodle 3.0/3.1, it will probably work with other recent versions of Moodle, and will be tested with Moodle 3.2 throughout the development cycle for that version. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice. It has been discussed in the Moodle forums here
 https://moodle.org/mod/forum/discuss.php?d=337262
 
 ###Who am I?
@@ -53,7 +53,6 @@ https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 
 ***
 ###Roadmap/possible future features
- * Get it accepted in the Moodle plugins database 
  * Select groups of words/split by sentence: Additional syntax to mark incorrect chunks of text
  * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
  * Work in the Moodle mobile App: Probably not any time soon. It appears to work fine on standard mobile browsers.
