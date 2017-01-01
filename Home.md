@@ -55,7 +55,7 @@ https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 ###Roadmap/possible future features
  * Select groups of words/split by sentence: Additional syntax to mark incorrect chunks of text
  * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
- * Work in the Moodle mobile App: Probably not any time soon. It appears to work fine on standard mobile browsers.
+ * Work in the Moodle mobile App: Exploratory work here https://github.com/marcusgreen/mma-qtype-wordselect
  * A way of marking some words unselectable. Only if it can be done with no/minimal syntax required
  * Flexibility in assigning penalties. This is user request so I need more details, (all or nothing marking?)
  * A generate a word square wizard
