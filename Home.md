@@ -1,6 +1,6 @@
 ## Word Select Question Type
 
-[Roadmap/future features]
+- [Roadmap/future features]
 
 A very easy to use Moodle question type that allows a teacher to create text where one or more words are indicated to be the correct answers. The student is presented with the text and can select one or more words and is marked according to if they are correct.
 
