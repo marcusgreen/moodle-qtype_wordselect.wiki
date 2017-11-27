@@ -1,4 +1,7 @@
 ## Word Select Question Type
+
+[Roadmap/future features]
+
 A very easy to use Moodle question type that allows a teacher to create text where one or more words are indicated to be the correct answers. The student is presented with the text and can select one or more words and is marked according to if they are correct.
 
 You can see a short video of it in action in this Youtube video
@@ -52,7 +55,7 @@ Read a little about me here
 https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 
 ***
-### Roadmap/possible future features
+### Roadmap/future features
  * Select groups of words/split by sentence: Additional syntax to mark incorrect chunks of text
  * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
  * Work in the Moodle mobile App: Exploratory work here https://github.com/marcusgreen/mma-qtype-wordselect
