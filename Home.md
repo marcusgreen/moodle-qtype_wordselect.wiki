@@ -43,6 +43,13 @@ The question type requires javascript to be enabled.  The primary use is expecte
 
 ### Testing
 It has been developed mainly with Chrome,Firefox and MS IE and briefly tested on various Android and Apple ioS devices. It comes with Behat scripts that perform testing by driving a web browser. Windows 8.1 and Debian Linux were the main development platforms.
+The behat tests have tags. To test only basic use the following
+
+vendor/bin/behat --config /Applications/MAMP/htdocs/moodle/behatdata/behatrun/behat/behat.yml --tags=@qtype_wordselect_basic
+
+To test all three use
+
+vendor/bin/behat --config /Applications/MAMP/htdocs/moodle/behatdata/behatrun/behat/behat.yml --tags=@qtype_wordselect
 
 ### Status
 The code is currently considered mature and stable and is available as a download from the Moodle plugins database. It been developed under Moodle 3.0/3.1, it will probably work with other recent versions of Moodle, and will be tested with Moodle 3.2 throughout the development cycle for that version. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice. It has been discussed in the Moodle forums here
