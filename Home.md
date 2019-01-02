@@ -63,6 +63,6 @@ https://github.com/marcusgreen/moodle-qtype_gapfill/wiki
 ### Roadmap/future features
  * ~~Fractional penalty for incorrect word selection, e.g. each incorrect selection deducts 25%~~ done
  * Feedback according to what word is selected:Keen on this, but only if it adds no more syntax requirements
- * Work in the Moodle mobile App: Exploratory work here https://github.com/marcusgreen/mma-qtype-wordselect
+ * ~~Work in the Moodle mobile App: Exploratory work here https://github.com/marcusgreen/mma-qtype-wordselect~~ done
  * ~~A way of marking some words unselectable.~~ done
  * A generate a word square wizard
