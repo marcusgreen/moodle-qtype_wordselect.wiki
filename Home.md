@@ -52,8 +52,10 @@ To test all three use
 vendor/bin/behat --config /Applications/MAMP/htdocs/moodle/behatdata/behatrun/behat/behat.yml --tags=@qtype_wordselect
 
 ### Status
-The code is currently considered mature and stable and is available as a download from the Moodle plugins database. It been developed under Moodle 3.0/3.1, it will probably work with other recent versions of Moodle, and will be tested with Moodle 3.2 throughout the development cycle for that version. I have tested it briefly with the Question Practice module and it seems to work. https://github.com/marcusgreen/moodle-mod_qpractice. It has been discussed in the Moodle forums here
-https://moodle.org/mod/forum/discuss.php?d=337262
+The code is currently considered mature and stable and is available as a download from the Moodle plugins database. It has been discussed in the Moodle forums here
+https://moodle.org/mod/forum/discuss.php?d=337262 .
+You can see statistics on the number of sites that are using it here
+https://moodle.org/plugins/stats.php?plugin=qtype_wordselect
 
 ### Who am I?
 Read a little about me here
