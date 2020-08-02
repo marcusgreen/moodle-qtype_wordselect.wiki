@@ -1,4 +1,4 @@
-## Warning
+## Warning this could break your Moodle
 
 Generally you cannot downgrade a Moodle plugin to an earlier version. If install the code for an earlier version of a plugin you will receive a warning and the code will not install. However there may be times when a new version does not work and you really need to go to an older version. This should only be done when there are no other options and ideally with advice from the creator of the plugin. Take backups before attempting this. 
 
