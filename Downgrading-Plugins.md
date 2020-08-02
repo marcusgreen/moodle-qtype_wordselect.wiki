@@ -26,6 +26,8 @@ Update the Moodle database so the database stores the version of the older versi
 `UPDATE mdl_config_plugins SET value = '2018120300' WHERE plugin = 'qtype_wordselect' and  name = 'version';`
 
 Then go to the Admin interface and check if it asks you to upgrade (it may not), then check version number matches what you expect from 
-yourmoodle/admin/qtypes.php
+yourmoodle/admin/qtypes.php.
+
+Check the plugin works as you expect.
 
 
